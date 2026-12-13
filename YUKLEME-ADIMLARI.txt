@@ -1,0 +1,5 @@
+SEO hizmet sayfaları paketi
+
+GitHub deposunun ana dizinine bu paketteki index.html ve sitemap.xml dosyalarını mevcut dosyaların üzerine yükleyin. Ardından hizmetler klasörünü (içindeki service.css ve 8 hizmet klasörüyle birlikte) ana dizine yükleyin. CNAME, robots.txt, logo ve assets klasörüne dokunmayın.
+
+Yükleme sonrası Search Console > Site Haritaları bölümünde sitemap.xml için yeniden gönderin. Her hizmet URL’sini URL Denetimi ile ayrı ayrı kontrol edip dizine eklenmesini isteyin.
