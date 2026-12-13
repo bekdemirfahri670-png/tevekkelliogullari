@@ -1,0 +1,25 @@
+TEVEKKELLIOGULLARI.COM – GITHUB PAGES YAYIN
+
+1) ZIP dosyasini bilgisayariniza indirin ve cikartin.
+2) GitHub'da Public bir repository olusturun.
+3) ZIP icindeki dosyalari repository ana dizinine yukleyin:
+   - index.html
+   - CNAME
+   - README.md
+   - logo-tevekkelliogullari.png
+4) Repository > Settings > Pages:
+   - Source: Deploy from a branch
+   - Branch: main
+   - Folder: / (root)
+   - Save
+5) Domain saglayicinizin DNS yonetiminde GitHub Pages'in guncel talimatlarina gore
+   tevekkelliogullari.com alan adini baglayin. DNS kayitlarini saglayici panelinde
+   GitHub'in resmi Pages dokumaniyla eslestirin; rastgele IP veya kayit girmeyin.
+6) Pages ayarinda DNS dogrulamasi tamamlandiginda Enforce HTTPS secenegini acin.
+
+ONEMLI:
+- ZIP dosyasinin kendisini GitHub'a yuklemeyin; icindeki dosyalari yukleyin.
+- index.html dosyasini repository ana dizinine koyun.
+- CNAME dosyasini silmeyin.
+- Her guncellemede index.html dosyasini yenisiyle degistirin.
+- Mobil menuyu acip kapatmayi, telefon ve WhatsApp butonlarini gercek telefonda test edin.
